@@ -1,6 +1,6 @@
 
 # How The RTS format Works
-(This pat of the documentation is a bit messy. I apologize in advance. just use the blender plugin)
+(This part of the documentation is a bit messy. I apologize in advance. just use the blender plugin)
 
 A Scene is stored in an rts (ray traced scene) file.
 ***
