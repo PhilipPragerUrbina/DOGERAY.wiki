@@ -29,7 +29,7 @@ Use r instead of number for random number between 0 and 1
 First three are position: eg: 0,0,-1
 
 
-Then there is object type. 0=sphere 1=plane 3=tri
+Then there is object type. 0=sphere 3=tri
 
 
 The next three are rgb values for the materials.  should be 0-1 but you can go above for lights
