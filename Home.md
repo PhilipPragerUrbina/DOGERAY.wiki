@@ -1,5 +1,8 @@
 ## Welcome to the DOGERAY wiki(VERY WIP)!
-Dogeray is a CUDA Raytracer/Pathtracer that runs of the GPU. Its made from scratch in c++ and is one of my first computer graphics projects. I has many features and more are being added all the time. The underlying algorthm is based off of Ray Tracing In one Weekend.
+Dogeray is a CUDA Raytracer/Pathtracer that runs on the GPU. It is made from scratch in C++ and is one of my first computer graphics projects. It has many features and more are being added all the time. 
+
+The underlying algorthm is based off of Ray Tracing In one Weekend: https://raytracing.github.io/
+
 
 Requires CUDA and SDL2 set up
 
