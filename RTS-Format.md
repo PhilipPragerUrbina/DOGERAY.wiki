@@ -14,7 +14,7 @@ Use a slash to comment eg:  /hello
 
 Put settings with *
 
-settings format: *,camx,camy,camz,apeture, looktargetx,looktargety,looktargetz,focus distance, fov, max depth, samples per frame, background intensity 
+settings format: *,camx,camy,camz,apeture, looktargetx,looktargety,looktargetz,focus distance, fov, max depth, samples per frame, background intensity,background texture
 
 
 ***
