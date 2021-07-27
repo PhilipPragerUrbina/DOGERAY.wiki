@@ -18,8 +18,8 @@ You can only export one object but it can have multiple materials. Just control 
 
 Emission color and brightness is done through main color
 
-add textures like normal but then convert them to ppm4 files after and put them in the same folder as the scene file 
-(https://replit.com/@PhilipPrager1/ppm-converter#main.py)
+Add textures like normal but then convert them to ppm4 files with the same name and put them in the same folder as the scene file 
+(https://replit.com/@PhilipPrager1/ppm-converter#main.py) They are currently only for principled color and world environment textures
 
 ***
 
