@@ -18,6 +18,8 @@ Make sure to have your textures in the same directory you will be exporting to
 
 World Environment Textures are also exported(Alignment may be different)
 
+Converting High Res textures Takes a while!!!  Blender may freeze up for a bit after export. Closing blender early might cause you to be missing some textures but the file itself should be fine. You can manually convert textures and put them in the rts file directory at: https://replit.com/@PhilipPrager1/ppm-converter#main.py 
+
 ***
 
 ## Materials
