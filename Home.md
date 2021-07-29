@@ -8,7 +8,10 @@ Requires CUDA and SDL2 set up
 
 Controls:
 
-Arrow keys= move around
-W=up
-S=down
-A and D=Cycle through BVH node preview
+Arrow keys = move around
+
+W = up
+
+S = down
+
+A and D = Cycle through BVH node preview
