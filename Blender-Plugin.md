@@ -6,20 +6,17 @@ The best way to make scene files is with the blender plugin! Install and use jus
 ***
 
 
-## Things to consider(This will get easier):
+## Things to consider:
 
-Triangulate verything
-
-Currently you must rotate everything on the x axis 90 degrees for correct alignment
+Triangulate everything
 
 Camera position is exported
 
-You can only export one object but it can have multiple materials. Just control j everything at the end.
+The one selected object is exported. Multiple materials are supported so you can just combine your objects before export with CTRL J
 
-Emission color and brightness is done through main color
+Make sure to have your textures in the same directory you will be exporting to
 
-Add textures like normal but then convert them to ppm4 files with the same name and put them in the same folder as the scene file 
-(https://replit.com/@PhilipPrager1/ppm-converter#main.py) They are currently only for principled color and world environment textures
+World Environment Textures are also exported(Alignment may be different)
 
 ***
 
@@ -40,6 +37,8 @@ principled.inputs['Roughness'] = Roughness for metal
 principled.inputs['IOR'] = Refraction index for glass
 
 principled.inputs['Color'] = main color, color texture, or emissive color 
+
+Emission color and brightness is done through main color
 
 By default the material is diffuse.
 
