@@ -14,4 +14,4 @@ W = up
 
 S = down
 
-A and D = Cycle through BVH node preview
+Space= screenshot/image export (Will be saved in same directory as RTS file and with same name)
