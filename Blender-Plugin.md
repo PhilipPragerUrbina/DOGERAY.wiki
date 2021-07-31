@@ -29,11 +29,13 @@ Here are all the values and what the do:
 
 principled.inputs['Metallic'] >0.5 = Metal
 
+principled.inputs['Specular'] >0.7 = Glossy
+
 principled.inputs['Transmission'] > 0.5 = Glass
 
 principled.inputs['Emission'] >0.5 = Emissive
 
-principled.inputs['Roughness'] = Roughness for metal
+principled.inputs['Roughness'] = Roughness for metal or glossy
 
 principled.inputs['IOR'] = Refraction index for glass
 
