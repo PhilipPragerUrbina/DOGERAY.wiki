@@ -18,9 +18,6 @@ Make sure to have your textures in the same directory you will be exporting to
 
 World Environment Textures are also exported(Alignment may be different)
 
-Converting High Res textures Takes a while!!!  Blender may freeze up for a bit after export. Closing blender early might cause you to be missing some textures but the file itself should be fine. You can manually convert textures and put them in the rts file directory at: https://replit.com/@PhilipPrager1/ppm-converter#main.py 
-
-Avoid special characters in texture file names. They may cause the texture to not be read.
 
 ***
 
@@ -61,7 +58,14 @@ Background Intensity = How intense background light should be. 1 is normal.
 
 FOV = Field of View
 
+***
+## Troubleshooting
 
+Converting High Res textures Takes a while!!!  Blender may freeze up for a bit after export. Closing blender early might cause you to be missing some textures but the file itself should be fine. You can manually convert textures and put them in the RTS file directory at: https://replit.com/@PhilipPrager1/ppm-converter#main.py 
+
+Avoid special characters in texture file names. They may cause the texture to not be read.
+
+If you update the any textures and want to export the RTS file again. Delete the ppm file with the name of the texture in the RTS directory in order to get blender to generate a new one with the updated texture.
 
 
 
