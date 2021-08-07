@@ -57,7 +57,7 @@ position becomes vertex 1. dimensions become vertex2. the x,y,z for vertex 3 com
 
 
 
- Then come face normals, 3 vertex normals, 3 text coords, is smooth(0 or 1), is debug checker texure(0 or 1), color texture name("no" if none).
+ Then come face normals, 3 vertex normals, 3 text coords, is smooth(0 or 1), is debug checker texure(0 or 1), color texture name("no" if none),roughness texture name("no" if none).
 
  each Normal and tex coord are in x,y,z
 
