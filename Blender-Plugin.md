@@ -35,7 +35,7 @@ principled.inputs['Transmission'] > 0.5 = Glass
 
 principled.inputs['Emission'] >0.5 = Emissive
 
-principled.inputs['Roughness'] = Roughness for metal or glossy
+principled.inputs['Roughness'] = Roughness for metal or glossy , can also be texture
 
 principled.inputs['IOR'] = Refraction index for glass
 
