@@ -12,6 +12,8 @@ Triangulate everything
 
 Camera position is exported
 
+Unfortunately Auto smooth can not be exported from blender. Use edge split modifier instead for same results(make sure to apply)
+
 The one selected object is exported. Multiple materials are supported so you can just combine your objects before export with CTRL J
 
 Make sure to have your textures in the same directory you will be exporting to
