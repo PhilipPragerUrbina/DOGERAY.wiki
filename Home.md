@@ -3,6 +3,7 @@ Dogeray is a CUDA Raytracer/Pathtracer that runs on the GPU. It is made from scr
 
 The underlying algorthm is based off of Ray Tracing In one Weekend: https://raytracing.github.io/
 
+The original name of the project was RAYGPU so thats why you see that around.
 
 Requires CUDA and SDL2 set up
 
