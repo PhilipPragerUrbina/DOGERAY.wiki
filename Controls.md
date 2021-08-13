@@ -14,6 +14,6 @@ Z & X = edit focus distance
 
 B = motion blur effect
 
-Numpad 7&1 = look up and down
+Numpad 7&1 = move look target up and down
 
-Numpad 8,4,6,& 2= look up ,left , right, and down
+Numpad 8,4,6,& 2= move look target up ,left , right, and down
