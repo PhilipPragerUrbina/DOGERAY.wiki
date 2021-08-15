@@ -20,7 +20,7 @@
 
 -The resolution in blender plugin
 
--The threads per block in CudaStarter() fucntion
+-The threads per block in CudaStarter() function
 
 -other blender plugin settings such as number of bounces
 
