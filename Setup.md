@@ -18,11 +18,11 @@
 
 5) To have optimal performance on your GPU you may need to change a few settings:
 
--The resolution at the top of kenrel.cu
+-The resolution in blender plugin
 
--The threads per block in CudaStarter()
+-The threads per block in CudaStarter() fucntion
 
--Scene specific settings
+-other blender plugin settings such as number of bounces
 
 
 ### If the above doesn't work you can try creating a new project instead:
