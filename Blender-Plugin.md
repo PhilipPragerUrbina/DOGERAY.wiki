@@ -62,6 +62,8 @@ Background Intensity = How intense background light should be. 1 is normal.
 
 FOV = Field of View
 
+There are also two settings for screen/image resolution. Default is 720p which runs pretty well.
+
 There are also a two settings for Depth of field
 
 There is also a setting for the point the camera should look at
