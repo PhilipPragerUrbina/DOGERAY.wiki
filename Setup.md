@@ -1,9 +1,12 @@
-System Requirements:
+## System Requirements:
 
 -CUDA compatible NVIDA GPU
+
 -Visual studio 2019 capable of running c++
+
 -Blender 2.9
-In order to build:
+
+## In order to build:
 
 1) Install CUDA: https://developer.nvidia.com/cuda-downloads 
 
@@ -22,7 +25,7 @@ In order to build:
 -Scene specific settings
 
 
-If the above doesn't work you can try creating a new project instead:
+### If the above doesn't work you can try creating a new project instead:
 
 1)Install CUDA
 
@@ -32,7 +35,7 @@ If the above doesn't work you can try creating a new project instead:
 
 4)Paste in kernel.cu
 
-Setting up blender plugin: 
+## Setting up blender plugin: 
 
 1)install like any other plugin in blender 2.9
 
