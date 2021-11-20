@@ -2,6 +2,7 @@
 
 
 The best way to make scene files is with the blender plugin! Install and use just like any plugin. Export just like any format!
+Import may be slow with larger models but it is similar in speed to OBJ.
 
 ***
 
